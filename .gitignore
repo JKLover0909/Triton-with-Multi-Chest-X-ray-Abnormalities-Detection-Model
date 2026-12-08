@@ -19,6 +19,20 @@ nohup.out
 yte/csvs/**/*.csv
 yte2/train/csv/
 
+# VinDr-CXR images and YOLO labels (removed from the repo in 2026-12); keep local
+yte/data/
+yte/data_train/
+yte/data_val/
+yte/data_yolo_c1/images/
+yte/data_yolo_c1/labels/
+yte2/train/data_yolo/images/
+yte2/train/data_yolo/labels/
+# Ultralytics batch previews / predictions show dataset X-rays
+**/runs/**/train_batch*.jpg
+**/runs/**/val_batch*.jpg
+**/runs/**/predict*/
+yte2/output.jpg
+
 # Secrets
 .env
 
